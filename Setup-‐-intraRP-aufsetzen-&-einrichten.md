@@ -6,7 +6,7 @@ Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung fin
 
 ### intraRP aufsetzen
 1. Lade dir die [neueste Version](https://github.com/itshypax/intraRP/archive/refs/heads/main.zip) von intraRP herunter.
-2. Ziehe die heruntergeladenen Dateien (außer .sql-Dateien und die `phpinfo.php` in dein Website-Verzeichnis).
+2. Lade die heruntergeladenen Dateien (außer .sql-Dateien in dein Website-Verzeichnis) auf deinen Webserver hoch.
 3. Importiere die leere Datenbank-Struktur aus der Datei `datenbank.sql` in deine Datenbank. Greife hierfür auf deine Datenbank zu, wähle "importieren" aus und wähle die heruntergeladene SQL-Datei an.
    - Wenn gewünscht, können ein paar grundlegende Daten direkt mit der Datei `beispieldaten.sql` importiert werden. Dies ist erst <u>nach</u> dem Importieren der `datenbank.sql` fehlerfrei möglich. In dieser Datei ist z.B. ein Testbenutzer, einige grundlegende Ränge und Qualifikationen bereits vorhanden.
 4. Öffne die Konfigurierungsdatei unter `/assets/config/config.php` und passe diese gemäß deinen Wünschen an. `SYSTEM_COLOR` muss als [HEX-Code](https://kulturbanause.de/faq/hexadezimal-code/) angegeben werden.
