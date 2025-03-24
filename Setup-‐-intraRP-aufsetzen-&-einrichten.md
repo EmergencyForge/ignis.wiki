@@ -5,7 +5,7 @@ Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung fin
 - **Eine Datenbank** - Wie diese erstellt werden kann, musst du individuell bei deinem Hoster herausfinden.
 
 ### intraRP aufsetzen
-1. Lade dir die [neueste Version](https://github.com/itshypax/intraRP/releases/download/v0.3.1.1/intraRPv0.3.1.1.zip) von intraRP herunter.
+1. Lade dir die [neueste Version](https://github.com/itshypax/intraRP/releases) von intraRP herunter.
 2. Lade die heruntergeladenen Dateien (außer .sql-Dateien in dein Website-Verzeichnis) auf deinen Webserver hoch.
 3. Importiere die leere Datenbank-Struktur aus der Datei `datenbank.sql` in deine Datenbank. Greife hierfür auf deine Datenbank zu, wähle "importieren" aus und wähle die heruntergeladene SQL-Datei an.
    - Wenn gewünscht, können ein paar grundlegende Daten direkt mit der Datei `beispieldaten.sql` importiert werden. Dies ist erst <u>nach</u> dem Importieren der `datenbank.sql` fehlerfrei möglich. In dieser Datei ist z.B. ein Testbenutzer, einige grundlegende Ränge und Qualifikationen bereits vorhanden.
