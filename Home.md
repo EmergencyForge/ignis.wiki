@@ -1,1 +1,11 @@
-Welcome to the intraRP wiki!
+- [Setup ‐ intraRP aufsetzen & einrichten](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten)
+   - [Was wird benötigt?](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten#was-wird-ben%C3%B6tigt)
+   - [intraRP aufsetzen](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten#intrarp-aufsetzen)
+   - [Weitere Fragen?](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten#weitere-fragen)
+- [Übersicht aller Berechtigungen](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen)
+   - [Administration](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen#administration)
+   - [Antragsverwaltung](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen#antragsverwaltung)
+   - [Protokollverwaltung (eDIVI)](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen#protokollverwaltung-edivi)
+   - [Benutzerverwaltung (für Intranet-Benutzer)](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen#benutzerverwaltung-f%C3%BCr-intranet-benutzer)
+   - [Mitarbeiterverwaltung (für Mitarbeiter-Akten)](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen#mitarbeiterverwaltung-f%C3%BCr-mitarbeiter-akten)
+   - [Datei-Upload](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen#datei-upload)
