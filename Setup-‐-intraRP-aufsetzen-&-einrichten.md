@@ -3,7 +3,6 @@ Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung fin
 ### Was wird benötigt?
 - **Einen Webserver** - Anbieter hierfür lassen sich einfach per Google-Suche finden.
 - **Eine Datenbank** - Wie diese erstellt werden kann, musst du individuell bei deinem Hoster herausfinden.
-- **[FontAwesome](https://fontawesome.com/)** - Während der Entwicklung wurden teilweise eventuell Pro-Icons verwendet. Gegebenenfalls müssen diese getauscht werden. Ebenso muss die kostenlose Version ggf. eigenständig implementiert werden.
 
 ### intraRP aufsetzen
 1. Lade dir die [neueste Version](https://github.com/itshypax/intraRP/archive/refs/heads/main.zip) von intraRP herunter.
