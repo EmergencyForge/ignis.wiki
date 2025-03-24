@@ -1,6 +1,7 @@
 - [Setup ‐ intraRP aufsetzen & einrichten](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten)
    - [Was wird benötigt?](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten#was-wird-ben%C3%B6tigt)
    - [intraRP aufsetzen](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten#intrarp-aufsetzen)
+   - [Weitere Anpassung](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten#weitere-anpassung)
    - [Weitere Fragen?](https://github.com/itshypax/intraRP/wiki/Setup-%E2%80%90-intraRP-aufsetzen-&-einrichten#weitere-fragen)
 - [Übersicht aller Berechtigungen](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen)
    - [Administration](https://github.com/itshypax/intraRP/wiki/%C3%9Cbersicht-aller-Berechtigungen#administration)
