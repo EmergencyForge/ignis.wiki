@@ -1,4 +1,4 @@
-### Administratoren-Berechtigungen
+### Administration
 | Berechtigung | Beschreibung |
 | :--: | :-- |
 | `admin` | Gewährt Zugriff und Bearbeitungsrechte für alle Funktionen **(überschreibt andere Berechtigungen)** |
