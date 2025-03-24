@@ -43,5 +43,9 @@ define('DB_NAME', 'CHANGE_ME'); // Name der Datenbank
 8. Für die Verwendung des eDIVI Protokolls müssen in den Tabellen `intra_edivi_fahrzeuge` und `intra_edivi_ziele` noch Fahrzeuge und Zielorte festgelegt werden. 
 9. Nun kannst du intraRP in seinem vollen Funktionsumfang verwenden! 
 
+### Weitere Anpassung
+- Unter `/assets/favicon` können die Dateien zur Bearbeitung des Favicon (Icon, welches im Browser neben dem Seitentitel angezeigt wird) eingesehen und geändert werden. Zum Generieren der entsprechenden Dateien empfehle ich den [RealFaviconGenerator](https://realfavicongenerator.net/).
+- Grundsätzlich können alle Dateien an dem System frei und nach eigenen Wünschen angepasst und bearbeitet werden. Für Ergänzungen zum System (bspw. über eigene Erweiterungen) freue ich mich immer und gerne erweitere ich das System künftig weiter.
+
 ### Weitere Fragen?
 Immer noch Fragen? Kontaktiere mich gerne über Discord **@hypax** oder erstelle ein [Issue](https://github.com/itshypax/intraRP/issues). 
