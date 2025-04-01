@@ -1,14 +1,16 @@
 Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung findest du heraus, welche Schritte dich zu einer anwendbaren Version von **intraRP** bringen.
 
 ### Was wird benötigt?
-- **Einen Webserver** - Anbieter hierfür lassen sich einfach per Google-Suche finden.
+- **Einen Webserver** mit Möglichkeit zur Verwendung von "Composer" - Anbieter hierfür lassen sich einfach per Google-Suche finden.
 - **Eine Datenbank** - Wie diese erstellt werden kann, musst du individuell bei deinem Hoster herausfinden.
 
 ### intraRP aufsetzen
 1. Lade dir die [neueste Version](https://github.com/itshypax/intraRP/releases) von intraRP herunter.
 2. Lade die heruntergeladenen Dateien (außer .sql-Dateien in dein Website-Verzeichnis) auf deinen Webserver hoch.
+3. Bearbeite den Namen der Datei `.env.example` zu `.env` und hinterlege die Daten deiner Datenbank.
 3. Importiere die leere Datenbank-Struktur aus der Datei `datenbank.sql` in deine Datenbank. Greife hierfür auf deine Datenbank zu, wähle "importieren" aus und wähle die heruntergeladene SQL-Datei an.
    - Wenn gewünscht, können ein paar grundlegende Daten direkt mit der Datei `beispieldaten.sql` importiert werden. Dies ist erst <u>nach</u> dem Importieren der `datenbank.sql` fehlerfrei möglich. In dieser Datei ist z.B. ein Testbenutzer, einige grundlegende Ränge und Qualifikationen bereits vorhanden.
+4. Führe Composer auf deinem Webspace aus (in Plesk besteht dafür etwa eine eigene Funktion).
 4. Öffne die Konfigurierungsdatei unter `/assets/config/config.php` und passe diese gemäß deinen Wünschen an. `SYSTEM_COLOR` muss als [HEX-Code](https://kulturbanause.de/faq/hexadezimal-code/) angegeben werden.
 ```php
 // BASIS DATEN
@@ -25,11 +27,6 @@ define('SERVER_CITY', 'Musterstadt'); // Name der Stadt in welcher der Server sp
 define('RP_ORGTYPE', 'Berufsfeuerwehr'); // Art/Name der Organisation
 define('RP_STREET', 'Musterweg 0815'); // Straße der Organisation
 define('RP_ZIP', '1337'); // PLZ der Organisation
-// DATENBANK ZUGRIFF
-define('DB_HOST', 'localhost'); // Host der Datenbank (kann auch localhost sein)
-define('DB_USER', 'CHANGE_ME'); // Benutzername der Datenbank
-define('DB_PASS', 'CHANGE_ME'); // Passwort der Datenbank
-define('DB_NAME', 'CHANGE_ME'); // Name der Datenbank
 ```
 5. Solltest du die Beispieldaten importiert haben, kannst du dich nun unter dem Link deiner Website unter dem Verzeichnis `/admin/login.php` mit dem Benutzernamen `admin` und Passwort `admin123!` einloggen.
    - **Alternativ musst du in der Datenbank einen neuen Benutzer erstellen:**
