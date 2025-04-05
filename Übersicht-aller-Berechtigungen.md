@@ -19,6 +19,7 @@
 | `users_edit` | Benutzer kann andere Benutzer mit niedrigeren Berechtigungen bearbeiten |
 | `users_create` | Benutzer kann neue Benutzer erstellen |
 | `users_delete` | Benutzer kann bestehende Benutzer löschen |
+| `audit_log` | Benutzer kann globalen (Audit-) und Benutzer-Log einsehen (ab v0.3.5) |
 ### Mitarbeiterverwaltung (für Mitarbeiter-Akten)
 | Berechtigung | Beschreibung |
 | :--: | :-- |
