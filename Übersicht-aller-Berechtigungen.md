@@ -1,7 +1,7 @@
 ### Administration
 | Berechtigung (alt) | Berechtigung (ab v0.3.5.1) | Beschreibung |
 | :--: | :--: | :-- |
-| `admin` | `admin` | Gewährt Zugriff und Bearbeitungsrechte für alle Funktionen **(überschreibt andere Berechtigungen)** |
+| `admin` | `admin` | Gewährt Zugriff und Bearbeitungsrechte für alle Funktionen |
 ### Antragsverwaltung
 | Berechtigung (alt) | Berechtigung (ab v0.3.5.1) | Beschreibung |
 | :--: | :--: | :-- |
@@ -15,11 +15,11 @@
 ### Benutzerverwaltung (für Intranet-Benutzer)
 | Berechtigung (alt) | Berechtigung (ab v0.3.5.1) | Beschreibung |
 | :--: | :--: | :-- |
-| `users_view` | `users.view` | Benutzer kann Übersicht der Benutzer einsehen |
+| `users_view` | `users.view` | Benutzer kann die Übersicht der Benutzer einsehen |
 | `users_edit` | `users.edit` | Benutzer kann andere Benutzer mit niedrigeren Berechtigungen bearbeiten |
 | `users_create` | `users.create` | Benutzer kann neue Benutzer erstellen |
 | `users_delete` | `users.delete` | Benutzer kann bestehende Benutzer löschen |
-| `N/V` | `audit.view`| Benutzer kann globalen (Audit-) und Benutzer-Log einsehen (ab v0.3.5) |
+| `-` | `audit.view`| Benutzer kann globalen (Audit-) und Benutzer-Log einsehen |
 ### Mitarbeiterverwaltung (für Mitarbeiter-Akten)
 | Berechtigung (alt) | Berechtigung (ab v0.3.5.1) | Beschreibung |
 | :--: | :--: | :-- |
