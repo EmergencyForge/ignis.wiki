@@ -6,7 +6,7 @@ Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung fin
 - **Eine Discord-Applikation** - Eine Erklärung, wie du diese erstellst und konfigurieren musst, findest du [hier](https://github.com/intraRP/intraRP/wiki/Setup-%E2%80%90-Discord%E2%80%90Applikation-erstellen).
 
 ### intraRP aufsetzen
-1. Lade dir die [neueste Version](https://github.com/itshypax/intraRP/releases) von intraRP herunter.
+1. Lade dir die neueste Version von intraRP herunter.
 2. Lade die heruntergeladenen Dateien (außer .sql-Dateien in dein Website-Verzeichnis) auf deinen Webserver hoch.
 3. Bearbeite den Namen der Datei `.env.example` zu `.env` und hinterlege die Daten deiner Datenbank.
 3. Importiere die leere Datenbank-Struktur aus der Datei `datenbank.sql` in deine Datenbank. Greife hierfür auf deine Datenbank zu, wähle "importieren" aus und wähle die heruntergeladene SQL-Datei an.
