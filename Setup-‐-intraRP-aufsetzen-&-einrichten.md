@@ -10,7 +10,6 @@ Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung fin
 2. Lade die heruntergeladenen Dateien (außer .sql-Dateien in dein Website-Verzeichnis) auf deinen Webserver hoch.
 3. Bearbeite den Namen der Datei `.env.example` zu `.env` und hinterlege die Daten deiner Datenbank.
 3. Importiere die leere Datenbank-Struktur aus der Datei `datenbank.sql` in deine Datenbank. Greife hierfür auf deine Datenbank zu, wähle "importieren" aus und wähle die heruntergeladene SQL-Datei an.
-   - Wenn gewünscht, können ein paar grundlegende Daten direkt mit der Datei `beispieldaten.sql` importiert werden. Dies ist erst <u>nach</u> dem Importieren der `datenbank.sql` fehlerfrei möglich. In dieser Datei ist z.B. ein Testbenutzer, einige grundlegende Ränge und Qualifikationen bereits vorhanden.
 4. Führe Composer auf deinem Webspace aus (in Plesk besteht dafür etwa eine eigene Funktion).
 4. Öffne die Konfigurierungsdatei unter `/assets/config/config.php` und passe diese gemäß deinen Wünschen an. `SYSTEM_COLOR` muss als [HEX-Code](https://kulturbanause.de/faq/hexadezimal-code/) angegeben werden.
 5. In der Tabelle `intra_users_roles` müssen die Ränge (oder "Rollen") für das Intranet festgelegt werden.
