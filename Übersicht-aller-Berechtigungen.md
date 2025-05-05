@@ -7,7 +7,7 @@
 | :--: | :--: | :-- |
 | `antraege_view` | `application.view` | Benutzer kann Beförderungsanträge einsehen |
 | `antraege_edit` | `application.edit` | Benutzer kann Beförderungsanträge bearbeiten |
-### Protokollverwaltung (eDIVI)
+### Protokollverwaltung (eNOTF)
 | Berechtigung (alt) | Berechtigung (ab v0.3.5.1) | Beschreibung |
 | :--: | :--: | :-- |
 | `edivi_view` | `edivi.view` | Benutzer kann Übersicht der eDIVI Protokolle einsehen |
