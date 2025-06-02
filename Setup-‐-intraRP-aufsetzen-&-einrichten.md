@@ -8,7 +8,7 @@ Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung fin
 ### intraRP aufsetzen
 1. Lade dir die neueste Version von intraRP herunter.
 2. Lade die heruntergeladenen Dateien (außer .sql-Dateien in dein Website-Verzeichnis) auf deinen Webserver hoch.
-3. Bearbeite den Namen der Datei `.env.example` zu `.env` und hinterlege die Daten deiner Datenbank.
+3. Bearbeite den Namen der Datei `.env.example` zu `.env` und hinterlege die Daten deiner Datenbank & deiner Discord-Applikation.
 3. Importiere die leere Datenbank-Struktur aus der Datei `datenbank.sql` in deine Datenbank. Greife hierfür auf deine Datenbank zu, wähle "importieren" aus und wähle die heruntergeladene SQL-Datei an.
 4. Führe Composer auf deinem Webspace aus (in Plesk besteht dafür etwa eine eigene Funktion).
 4. Öffne die Konfigurierungsdatei unter `/assets/config/config.php` und passe diese gemäß deinen Wünschen an. `SYSTEM_COLOR` muss als [HEX-Code](https://kulturbanause.de/faq/hexadezimal-code/) angegeben werden.
