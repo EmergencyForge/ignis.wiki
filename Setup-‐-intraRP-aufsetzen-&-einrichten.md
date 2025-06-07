@@ -9,7 +9,7 @@ Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung fin
 1. Lade dir die neueste Version von intraRP herunter.
 2. Lade die heruntergeladenen Dateien (außer .sql-Dateien in dein Website-Verzeichnis) auf deinen Webserver hoch.
 3. Bearbeite den Namen der Datei `.env.example` zu `.env` und hinterlege die Daten deiner Datenbank & deiner Discord-Applikation.
-3. **Achtung! Dieser Schritt kann ab Version 0.4.1.6 ignoriert und übersprungen werden!** Importiere die leere Datenbank-Struktur aus der Datei `datenbank.sql` in deine Datenbank. Greife hierfür auf deine Datenbank zu, wähle "importieren" aus und wähle die heruntergeladene SQL-Datei an.
+3. **Achtung! Dieser Schritt kann ab Version 0.4.1.6 ignoriert und übersprungen werden:** Importiere die leere Datenbank-Struktur aus der Datei `datenbank.sql` in deine Datenbank. Greife hierfür auf deine Datenbank zu, wähle "importieren" aus und wähle die heruntergeladene SQL-Datei an.
 4. Führe Composer auf deinem Webspace aus (in Plesk besteht dafür etwa eine eigene Funktion).
 4. Öffne die Konfigurierungsdatei unter `/assets/config/config.php` und passe diese gemäß deinen Wünschen an. `SYSTEM_COLOR` muss als [HEX-Code](https://kulturbanause.de/faq/hexadezimal-code/) angegeben werden.
 5. In der Tabelle `intra_users_roles` müssen die Ränge (oder "Rollen") für das Intranet festgelegt werden.
