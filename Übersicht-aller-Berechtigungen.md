@@ -10,8 +10,8 @@
 ### Protokollverwaltung (eNOTF)
 | Berechtigung (alt) | Berechtigung (ab v0.3.5.1) | Beschreibung |
 | :--: | :--: | :-- |
-| `edivi_view` | `edivi.view` | Benutzer kann Übersicht der eDIVI Protokolle einsehen |
-| `edivi_edit` | `edivi.edit` | Benutzer kann eDIVI Protokolle bearbeiten (Zugriff auf QM-Aktionen & Kommentare) |
+| `edivi_view` | `edivi.view` | Benutzer kann Übersicht der eNOTF-Protokolle einsehen |
+| `edivi_edit` | `edivi.edit` | Benutzer kann eNOTF-Protokolle bearbeiten (Zugriff auf QM-Aktionen & Kommentare) |
 ### Benutzerverwaltung (für Intranet-Benutzer)
 | Berechtigung (alt) | Berechtigung (ab v0.3.5.1) | Beschreibung |
 | :--: | :--: | :-- |
