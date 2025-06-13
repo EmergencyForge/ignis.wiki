@@ -1,5 +1,5 @@
-> [!WARNING]  
-> Aktuell funktionieren die Verlinkungen in intraRP nur wenn das System auf eine Subdomain oder ins Hauptverzeichnis (z.B. xy.test.de oder test.de) installiert wird. Aktuell ist es nicht möglich das System in einem Unterordner fehlerfrei zu installieren. Wir arbeiten hierfür an einer Lösung.
+> [!NOTE]
+> Ab Version `0.4.1.12` unterstützt das System Installationen ins Hauptverzeichnis bzw. eine Subdomain (z.B. `test.de/` oder `xyz.test.de/`) als auch in einen Unterordner (z.B. `test.de/xyz/`).
 
 Du willst **intraRP** auch für dein Projekt verwenden? Mit dieser Anleitung findest du heraus, welche Schritte dich zu einer anwendbaren Version von **intraRP** bringen.
 
